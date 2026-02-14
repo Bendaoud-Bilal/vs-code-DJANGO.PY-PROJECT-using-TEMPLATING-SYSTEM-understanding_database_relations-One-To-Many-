@@ -1,0 +1,13 @@
+<!-- templates/home.html -->
+<h1>homepage</h1>
+
+<ul>
+    {% for author in authors %}
+    <li>{{ author.name }}</li>
+    <ul>
+        {% for book in author.book_set.all %}
+        <li>{{ book.title }}</li>
+        {% endfor %}
+    </ul>
+    {% endfor %}
+</ul>
